@@ -1,1 +1,1 @@
-initSidebarItems({"constant":[["HISTORY_SIZE",""]],"struct":[["History",""]]});
+window.SIDEBAR_ITEMS = {"constant":["HISTORY_SIZE"],"struct":["History"]};
